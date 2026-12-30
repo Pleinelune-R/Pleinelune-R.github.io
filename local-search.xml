@@ -17,7 +17,7 @@
   
   
   <entry>
-    <title></title>
+    <title>LoMix：用于医疗图像分割的可学习加权多尺度逻辑混合</title>
     <link href="/2026/02/28/Lomix/"/>
     <url>/2026/02/28/Lomix/</url>
     
@@ -30,7 +30,7 @@
   
   
   <entry>
-    <title></title>
+    <title>Self Pre-Training：MAE自预训练在医学影像中的应用</title>
     <link href="/2025/12/15/SELF%20PRE-TRAINING%20WITH%20ADAPTIVE%20MASK%20AUTOENCODERS%20FOR%20VARIABLE-CONTRAST%203D%20MEDICAL%20IMAGING/"/>
     <url>/2025/12/15/SELF%20PRE-TRAINING%20WITH%20ADAPTIVE%20MASK%20AUTOENCODERS%20FOR%20VARIABLE-CONTRAST%203D%20MEDICAL%20IMAGING/</url>
     
@@ -43,7 +43,7 @@
   
   
   <entry>
-    <title></title>
+    <title>MAE3D预训练与CNN Decoder的医学图像分割</title>
     <link href="/2025/11/12/medseg/"/>
     <url>/2025/11/12/medseg/</url>
     
